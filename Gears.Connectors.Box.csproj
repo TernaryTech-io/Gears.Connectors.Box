@@ -11,6 +11,8 @@
     <RootNamespace>Gears.Connectors.Box</RootNamespace>
     <Description>The Gears Box connector: a Box folder as connected storage, with app (Client Credentials Grant) and sign-in credentials, a folder picker and nodes. Install it in Gears from Administration › Settings › Connectors.</Description>
     <PackageTags>gears;gears-connector;box</PackageTags>
+    <!-- The tests are a project of their own, below this one. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);tests/**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
